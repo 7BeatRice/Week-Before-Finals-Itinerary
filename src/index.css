@@ -1,0 +1,58 @@
+*{
+  color:  #FFFEF7;
+  background-color: #96938D;
+
+}
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh; 
+}
+
+th{
+  width: 120px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+td{
+  padding: 5px;
+  border: 2px white solid;
+  margin: -2px;
+}
+
+.time{
+  height: 80px;
+  border: 0px black solid;
+}
+.EventBlue{
+  background-color: rgb(212, 232, 252);
+}
+.EventPink{
+  background-color: rgb(255, 175, 222);
+}
+.EventOffwhite{
+  background-color: rgb(242, 245, 208);
+}
+.EventRed{
+  background-color: rgb(233, 127, 127);
+}
+.EventPurple{
+  background-color: rgb(233, 127, 228);
+}
+.EventGreen{
+  background-color: rgb(127, 233, 162);
+}
+.EventSilver{
+  background-color: rgb(188, 198, 204);
+}
+h5{
+  color: black;
+  background-color: inherit;
+}
+p{
+  color: black;
+  background-color: inherit;
+
+}
